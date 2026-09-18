@@ -1,0 +1,37 @@
+.vaccination-by-gender-container {
+  display: flex;
+  flex-direction: column;
+  background-color: #1c1c2b;
+  margin-bottom: 20px;
+  padding: 20px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.vaccination-by-gender-heading {
+  color: #94a3b8;
+  font-family: 'Roboto';
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1.5;
+  margin-bottom: 16px;
+}
+
+.gender-pie-chart-container {
+  width: 100%;
+  height: 300px;
+}
+
+/* Responsive Breakpoints */
+@media screen and (max-width: 768px) {
+  .vaccination-by-gender-heading {
+    font-size: 20px;
+    text-align: center;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .vaccination-by-gender-heading {
+    font-size: 18px;
+  }
+}
